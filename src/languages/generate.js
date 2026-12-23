@@ -1,7 +1,6 @@
 // generates app/languages/...
 import fs from 'fs';
 import JSON5 from 'json5';
-import jsBeautify from 'js-beautify';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -208,7 +207,7 @@ export function cmdAdd(code) {
         JSON5.parse(fs.readFileSync('./src/languages/_base-en.json5', { encoding: 'utf-8' })),
         code,
     );
-    fs.writeFileSync(path, jsBeautify.js(JSON5.stringify(lang), { indent_size: JSON_INDENT_SIZE }));
+    fs.writeFileSync(path, JSON5.stringify(lang, null, JSON_INDENT_SIZE));
     console.log('Created: ' + path);
 }
 

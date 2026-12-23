@@ -19,7 +19,6 @@
     "@parcel/transformer-sass": "2.16.4",
     "ag-psd": "^34.1.0",
     "buffer": "6.0.3",
-    "js-beautify": "^1.14.9",
     "json5": "2.2.3",
     "parcel": "2.16.4",
     "polygon-clipping": "0.15.7",
